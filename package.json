@@ -1,0 +1,19 @@
+{
+  "name": "tree-sitter-aardio",
+  "version": "0.0.1",
+  "description": "Tree-sitter grammar for the Aardio programming language",
+  "main": "index.js",
+  "scripts": {
+    "generate": "tree-sitter generate"
+  },
+  "keywords": [
+    "parser",
+    "tree-sitter",
+    "aardio"
+  ],
+  "author": "aardio",
+  "license": "MIT",
+  "devDependencies": {
+    "tree-sitter-cli": "^0.25.10"
+  }
+}

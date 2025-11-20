@@ -1,0 +1,34 @@
+{
+  "grammars": [
+    {
+      "name": "aardio",
+      "camelcase": "Aardio",
+      "scope": "source.aardio",
+      "path": ".",
+      "file-types": [
+        "aardio",
+        "aar"
+      ],
+      "highlights": [],
+      "tags": [],
+      "injection-regex": "^aardio$"
+    }
+  ],
+  "metadata": {
+    "version": "0.0.1",
+    "license": "MIT",
+    "description": "Aardio grammar for tree-sitter",
+    "authors": [
+      {
+        "name": "aardio"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/aardio/tree-sitter-aardio"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "node": true
+  }
+}
